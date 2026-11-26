@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rana - JavaScript Developer | Web Development Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Team<span>Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#team">Team Members</a></li>
+                <li><a href="index.html#contact">Contact Us</a></li>
+            </ul>
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Personal Profile Header -->
+    <header class="person-header" style="background: linear-gradient(135deg, #f7df1e, #f0db4f); margin-top: 70px; padding: 100px 0 50px; color: #323330; text-align: center;">
+        <div class="container">
+            <div class="person-header-content">
+                <!-- Image Alternative: Animated Avatar with Hijab -->
+                <div class="animated-avatar" style="width: 180px; height: 180px; margin: 0 auto 30px; position: relative;">
+                    <div class="avatar-circle" style="width: 180px; height: 180px; border-radius: 50%; border: 5px solid white; background: linear-gradient(135deg, #f7df1e, #f0db4f); display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);">
+                        <i class="fab fa-js" style="font-size: 5rem; color: #323330; z-index: 2; font-weight: bold;"></i>
+                        <!-- Hijab Effect -->
+                        <div class="hijab-overlay" style="position: absolute; top: 0; width: 100%; height: 40%; background: linear-gradient(to bottom, rgba(50,51,48,0.3), rgba(50,51,48,0.1)); border-radius: 50% 50% 0 0; clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%); z-index: 1;"></div>
+                    </div>
+                </div>
+                <h1 style="font-size: 2.8rem; margin-bottom: 10px; color: #323330; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);">Rana</h1>
+                <p class="person-title" style="font-size: 1.5rem; opacity: 0.9; margin-bottom: 5px; color: #323330;">Specialized JavaScript Developer</p>
+                <p class="person-subtitle" style="font-size: 1rem; opacity: 0.8; margin-bottom: 20px; color: #323330;">Interactive Frontend & Dynamic Web Applications Developer</p>
+                <p style="max-width: 700px; margin: 20px auto; font-size: 1.1rem; line-height: 1.8; color: #323330;">I work on adding interactivity and dynamism to websites using JavaScript and its various libraries. I transform static designs into interactive and enjoyable user experiences.</p>
+                <a href="index.html" class="btn" style="background-color: #323330; color: #f7df1e; margin-top: 20px; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">Back to Homepage</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Personal Information Section -->
+    <section class="section" style="background-color: #fff;">
+        <div class="container">
+            <h2 class="section-title">Personal Information</h2>
+            <div class="person-info-grid">
+                <div class="info-card" style="border-right-color: #f7df1e;">
+                    <div class="info-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 style="color: #323330;">Education</h3>
+                    <p>Bachelor's in Computer Science - Hebron University</p>
+                    <p class="info-detail">Specialized in interactive web application development</p>
+                </div>
+                <div class="info-card" style="border-right-color: #f7df1e;">
+                    <div class="info-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 style="color: #323330;">Experience</h3>
+                    <p>5 years in web application development</p>
+                    <p class="info-detail">+40 successful interactive projects</p>
+                </div>
+                <div class="info-card" style="border-right-color: #f7df1e;">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 style="color: #323330;">Location</h3>
+                    <p>Hebron, Palestine</p>
+                    <p class="info-detail">I work remotely with international teams</p>
+                </div>
+                <div class="info-card" style="border-right-color: #f7df1e;">
+                    <div class="info-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 style="color: #323330;">Achievements</h3>
+                    <p>Best Interactive Application Award 2023</p>
+                    <p class="info-detail">Palestinian Technology Hackathon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tasks Section -->
+    <section class="section" style="background-color: #f5f7ff;">
+        <div class="container">
+            <h2 class="section-title">Tasks & Responsibilities</h2>
+            <p class="section-subtitle">I transform ideas into interactive and smooth web applications</p>
+            
+            <div class="tasks-grid">
+                <div class="task-card" style="border-top-color: #f7df1e;">
+                    <div class="task-icon-circle" style="background-color: #f7df1e;">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>JavaScript Development</h3>
+                    <p>Writing clean and efficient JavaScript code to add interactivity and dynamic applications to the web using the latest practices.</p>
+                </div>
+                
+                <div class="task-card" style="border-top-color: #61dafb;">
+                    <div class="task-icon-circle" style="background-color: #61dafb;">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React Framework</h3>
+                    <p>Developing complex and scalable web applications using React.js framework and its ecosystem.</p>
+                </div>
+                
+                <div class="task-card" style="border-top-color: #339933;">
+                    <div class="task-icon-circle" style="background-color: #339933;">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Building APIs and backend services using Node.js and Express to create complete web applications.</p>
+                </div>
+                
+                <div class="task-card" style="border-top-color: #ff6b6b;">
+                    <div class="task-icon-circle" style="background-color: #ff6b6b;">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Code Testing</h3>
+                    <p>Writing comprehensive unit and integration tests to ensure code quality and application reliability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" style="background-color: #fff;">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Complete mastery of modern JavaScript technologies</p>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">JavaScript Fundamentals</h3>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>JavaScript ES6+</span>
+                            <span>96%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="96%" style="background-color: #f7df1e;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>TypeScript</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="88%" style="background-color: #3178c6;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Async Programming</span>
+                            <span>94%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="94%" style="background-color: #20c997;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Libraries & Frameworks</h3>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>React.js</span>
+                            <span>94%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="94%" style="background-color: #61dafb;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Next.js</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="85%" style="background-color: #000000;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Node.js</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-progress-bar" data-width="88%" style="background-color: #339933;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Examples Section -->
+    <section class="section" style="background-color: #f5f7ff;">
+        <div class="container">
+            <h2 class="section-title">Work Examples</h2>
+            <p class="section-subtitle">Interactive applications and real-world projects</p>
+            
+            <div class="work-examples">
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3 style="color: #323330;"><i class="fas fa-code"></i> Interactive Task Management Application</h3>
+                    </div>
+                    <pre><code>// Task management application using React and Hooks
+import React, { useState, useEffect } from 'react';
+import './App.css';
+
+function TodoApp() {
+    const [tasks, setTasks] = useState([]);
+    const [newTask, setNewTask] = useState('');
+    
+    // Load tasks from localStorage
+    useEffect(() => {
+        const savedTasks = JSON.parse(localStorage.getItem('tasks')) || [];
+        setTasks(savedTasks);
+    }, []);
+    
+    // Save tasks to localStorage
+    useEffect(() => {
+        localStorage.setItem('tasks', JSON.stringify(tasks));
+    }, [tasks]);
+    
+    const addTask = () => {
+        if (newTask.trim() === '') return;
+        
+        const task = {
+            id: Date.now(),
+            text: newTask,
+            completed: false,
+            createdAt: new Date().toLocaleDateString('en-US')
+        };
+        
+        setTasks([...tasks, task]);
+        setNewTask('');
+    };
+    
+    const toggleTask = (id) => {
+        setTasks(tasks.map(task => 
+            task.id === id ? { ...task, completed: !task.completed } : task
+        ));
+    };
+    
+    const deleteTask = (id) => {
+        setTasks(tasks.filter(task => task.id !== id));
+    };
+    
+    return (
+        &lt;div className="todo-app"&gt;
+            &lt;h1&gt;📝 My Task List&lt;/h1&gt;
+            
+            &lt;div className="task-input"&gt;
+                &lt;input
+                    type="text"
+                    value={newTask}
+                    onChange={(e) =&gt; setNewTask(e.target.value)}
+                    placeholder="Add a new task..."
+                    onKeyPress={(e) =&gt; e.key === 'Enter' &amp;&amp; addTask()}
+                /&gt;
+                &lt;button onClick={addTask}&gt;Add&lt;/button&gt;
+            &lt;/div&gt;
+            
+            &lt;div className="tasks-list"&gt;
+                {tasks.map(task =&gt; (
+                    &lt;div key={task.id} className={`task-item ${task.completed ? 'completed' : ''}`}&gt;
+                        &lt;input
+                            type="checkbox"
+                            checked={task.completed}
+                            onChange={() =&gt; toggleTask(task.id)}
+                        /&gt;
+                        &lt;span&gt;{task.text}&lt;/span&gt;
+                        &lt;button onClick={() =&gt; deleteTask(task.id)}&gt;Delete&lt;/button&gt;
+                    &lt;/div&gt;
+                ))}
+            &lt;/div&gt;
+            
+            &lt;div className="stats"&gt;
+                &lt;p&gt;Completed Tasks: {tasks.filter(t =&gt; t.completed).length}&lt;/p&gt;
+                &lt;p&gt;Remaining Tasks: {tasks.filter(t =&gt; !t.completed).length}&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    );
+}
+
+export default TodoApp;</code></pre>
+                </div>
+                
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3 style="color: #323330;"><i class="fas fa-rocket"></i> Completed Projects</h3>
+                    </div>
+                    <div class="projects-showcase">
+                        <div class="project-item">
+                            <div class="project-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="project-content">
+                                <h4>Palestinian Project Management Platform</h4>
+                                <p>Complete web application for project management using React and Firebase with real-time synchronization and team management.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">React</span>
+                                    <span class="project-tag">Firebase</span>
+                                    <span class="project-tag">Real-time</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-item">
+                            <div class="project-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="project-content">
+                                <h4>Local Analytics Dashboard</h4>
+                                <p>Interactive dashboard for displaying analytics and statistics using Chart.js and D3.js with live updates.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Chart.js</span>
+                                    <span class="project-tag">D3.js</span>
+                                    <span class="project-tag">API Integration</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-item">
+                            <div class="project-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-content">
+                                <h4>Palestinian E-commerce Platform</h4>
+                                <p>Development of interactive e-commerce store interface with dynamic shopping cart, order processing, and electronic payment.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">E-commerce</span>
+                                    <span class="project-tag">Payment</span>
+                                    <span class="project-tag">Cart System</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="section" style="background: linear-gradient(135deg, #f7df1e, #f0db4f); color: #323330;">
+        <div class="container">
+            <div class="quote-container">
+                <i class="fas fa-quote-right quote-icon" style="color: #323330;"></i>
+                <p class="quote-text">"Code is not just commands for computers, but a language for creativity and problem-solving. Every line in JavaScript can create an unforgettable user experience or solve a complex problem simply."</p>
+                <p class="quote-author">— Rana, JavaScript Developer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="currentYear">2023</span> Web Development Team - Hebron, Palestine. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Update current year
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElement = document.getElementById('currentYear');
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+    <style>
+        /* Additional styles specific to JavaScript page */
+        .person-subtitle {
+            font-size: 1rem;
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+        
+        .info-icon {
+            font-size: 2rem;
+            color: #f7df1e;
+            margin-bottom: 15px;
+        }
+        
+        .tasks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .task-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid;
+        }
+        
+        .task-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .task-icon-circle {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 1.8rem;
+        }
+        
+        .task-card h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .task-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .skill-category {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .skill-category-title {
+            color: #f7df1e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .projects-showcase {
+            padding: 20px;
+        }
+        
+        .project-item {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .project-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .project-icon {
+            width: 50px;
+            height: 50px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #f7df1e;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .project-content {
+            flex: 1;
+        }
+        
+        .project-content h4 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .project-tag {
+            background: #f8f9fa;
+            color: #495057;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+        
+        .quote-container {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .quote-icon {
+            font-size: 3rem;
+            opacity: 0.3;
+            margin-bottom: 20px;
+        }
+        
+        .quote-text {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .quote-author {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            .tasks-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .project-icon {
+                margin: 0 auto;
+            }
+            
+            .quote-text {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Effects for Avatar */
+        @keyframes avatarGlow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(247, 223, 30, 0.5);
+            }
+            50% { 
+                box-shadow: 0 0 40px rgba(247, 223, 30, 0.8);
+            }
+        }
+        
+        .animated-avatar:hover .avatar-circle {
+            animation: avatarGlow 2s ease-in-out infinite;
+        }
+    </style>
+</body>
+</html>
